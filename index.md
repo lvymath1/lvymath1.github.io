@@ -27,10 +27,10 @@
 ## Conferences 🎤 {#Conferences}
 
 #### <span style="font-size: 20px;">Robust Submodular Multiple-path Orienteering Problem for Heterogeneous Robots Under Budgeted Attacks</span>
-<em>Kang Wang</em>, **<em>Yang Lv</em>**, <em>Dachuan Xu</em>, <em>Ruiqi Yang</em> — **ICLR2026 poster** (CCF-A), **ICOTA2026 best paper**  [📄Paper](https://github.com/lvymath1/lvyang.github.io/raw/main/files/Robust Submodular Multiple-path Orienteering Problem for Heterogeneous_Robots_Under_Budgeted_Attacks.pdf)
+<em>Kang Wang</em>, **<em>Yang Lv</em>**, <em>Xiaoyun Tian</em>, <em>Yapu Zhang</em> — **COCOA2026**  [📄Paper](https://github.com/lvymath1/lvyang.github.io/raw/main/files/Robust_Submodular_Multiple-path_Orienteering_Problem_for_Heterogeneous_Robots_Under_Budgeted_Attacks.pdf)
 
 #### <span style="font-size: 20px;">Efficient Submodular Maximization for Sums of Concave over Modular Functions</span>
-**<em>Yang Lv</em>**, <em>Guihao Wang</em>, <em>Xiaoyun Tian</em>, <em>Yapu Zhang</em> — **COCOA 2026** [📄Paper](https://github.com/lvymath1/lvyang.github.io/raw/main/files/Efficient_Submodular_Maximization.pdf) | [💻Code](https://github.com/lvymath1/Cooperative_Placement_of_Heterogeneous_Measurement_UAVs)
+**<em>Yang Lv</em>**, <em>Guihao Wang</em>, <em>Xiaoyun Tian</em>, <em>Yapu Zhang</em> — **ICLR2026** (CCF-A), **ICOTA2026 best paper**  [📄Paper](https://github.com/lvymath1/lvyang.github.io/raw/main/files/Efficient_Submodular_Maximization.pdf) | [💻Code](https://github.com/lvymath1/Cooperative_Placement_of_Heterogeneous_Measurement_UAVs)
 
 #### <span style="font-size: 20px;">Random Greedy Deployment of Heterogeneous UAVs</span>  
 **<em>Yang Lv</em>**, <em>Fengmin Wang</em>, <em>Xiankun Yu</em>, <em>Xin Li</em>, <em>Dachuan Xu</em>, <em>Ruiqi Yang</em> — **TAMC2025**  [📄Paper](https://github.com/lvymath1/lvyang.github.io/raw/main/files/Random_Greedy_Deployment.pdf) | [💻Code]([https://github.com/lvymath1/YourCodeRepo](https://github.com/lvymath1/Efficient-Submodular-Maximization))
